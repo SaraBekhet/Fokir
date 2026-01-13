@@ -1,0 +1,358 @@
+html {
+    scroll-behavior: smooth;
+}
+:target {
+    scroll-margin-top: 70px;
+}
+html {
+    scroll-padding-top: 70px;
+}
+.navbar {
+    background:fixed;
+    background-color: #303030;
+    padding-top: 10px;
+}
+.navbarlogo {
+    width: 50%;
+    padding-right: 30px;
+}
+.navbarlogo a{
+    color: red;
+    font-size: 24px;
+    font-weight: 800;
+    text-align: center;
+}
+.collapse {
+    width: 50%;
+}
+.collapse a{
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 300;
+    text-transform: uppercase;
+    text-align: left;
+}
+#home{
+    background: linear-gradient(rgba(0, 0, 0, 0.538)),url(../imges/slider-02.jpg);
+    height: 100dvh;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+}
+#home .container{
+    padding-top: 300px;
+}
+#home .container h3{
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+#home .container h1{
+    color: #FF305B;
+    font-size: 70px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: rgb(255, 48, 91);
+    text-align: center;
+}
+#home .container h4{
+    color: #FFFFFF;
+    font-size: 26px;
+    font-weight: 300;
+    text-transform: capitalize;
+    text-decoration: rgb(255, 255, 255);
+    text-align: center;
+}
+h4::after{
+  content:"|";
+  animation: typing 2s infinite;
+}
+.typing-text::after {
+    content: "";
+    animation: typing 5s infinite;
+    color: #FF305B;
+}
+@keyframes typing {
+    0%{
+        content: "D|";
+    }
+    2.5%{
+        content: "De|";
+    }
+    5%{
+        content: "Des|";
+    }
+    7.5%{
+        content: "Desi|";
+    }
+    10%{
+        content: "Desig|";
+    }
+    12.5%{
+        content: "Design|";
+    }
+    15%{
+        content: "Designe|";
+    }
+    17.5%{
+         content: "Designer|";
+    }
+    20%{
+        content: "Designe|";
+    }
+    22.5%{
+        content: "Design|";
+    }
+    25%{
+        content: "Desig|";
+    }
+    27.5%{
+        content: "Desi|";
+    }
+    30%{
+        content: "Des|";
+    }
+    32.5%{
+        content: "De|";
+    }
+    35%{
+        content: "D|";
+    }
+    37.5%{
+        content: "|";
+    }
+    40%{
+         content: "D|";
+    }
+    42.5%{
+         content: "De|";
+    }
+    45%{
+         content: "Dev|";
+    }
+    47.5%{
+         content: "Deve|";
+    }
+    50%{
+         content: "Devel|";
+    }
+    52.5%{
+        content: "Develo|";
+    }
+    55%{
+         content: "Develop|";
+    }
+    57.5%{
+         content: "Develope|";
+    }
+    60%{
+        content: "Developer|";
+    }
+    62.5%{
+         content: "Develope|";
+    }
+    65%{
+         content: "Develop|";
+    }
+    67.5%{
+         content: "Develo|";
+    }
+    70%{
+         content: "Devel|";
+    }
+    72.5%{
+         content: "Deve|";
+    }
+    75%{
+         content: "Dev|";
+    }
+    77.5%{
+         content: "De|";
+    }
+    80%{
+         content: "D|";
+    }
+    100%{
+         content: "|";
+    }
+}
+.about{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.imgcont{
+  position: relative;
+  top: 20px;
+  left: 20px;
+  overflow: hidden;
+}
+.layer{
+  transition: all 1s;
+    position: absolute;
+  top: 100%;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.imgcont:hover .layer{
+  top: 0;
+}
+.layer{
+    text-align: center;
+    padding-top: 45%;
+}
+.layer i{
+    color: #FFFFFF;
+}
+.layer i:hover{
+    color: #FF305B;
+}
+.services{
+    padding: 100px;
+}
+.serv{
+    display: flex;
+}
+.services h2{
+    color: #333333;
+    font-size: 40px;
+    font-weight: 800;
+    text-transform: capitalize;
+    text-decoration: rgb(51, 51, 51);
+    text-align: center;
+    padding-bottom: 50px;
+}
+.serv{
+    text-align: center;
+}
+.serv .icon{
+    padding: 20px;
+}
+.serv i{
+    color: #FF305B;
+    font-size: 36px;
+    /* font-weight: 400; */
+    text-decoration: rgb(255, 48, 91); 
+    text-align: center;
+    padding-bottom: 20px;
+}
+.serv h3{
+    color: #333333;
+    font-size: 24px;
+    font-weight: 600;
+    text-decoration: rgb(51, 51, 51);
+    text-align: center;
+    padding-bottom: 20px;
+}
+.serv p{
+    color: #555555;
+    font-size: 16px;
+    font-weight: 400;
+    text-decoration: rgb(85, 85, 85);
+    text-align: center;
+}
+.services .icon:hover{
+    background-color: white;   
+}
+.services .icon:hover i{
+    font-size: 40px;
+}
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 8px;
+}
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+.service-card i {
+    color: #FF305B;
+    font-size: 40px;
+}
+.service-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+#portfolio{
+    text-align: center;
+    width: 100%;
+}
+#portfolio h2{
+    padding-top: 100px;
+    padding-bottom: 50px;
+    color: #333333;
+    font-size: 40px;
+    font-weight: 800;
+    text-transform: capitalize;
+    text-decoration: rgb(51, 51, 51);
+    text-align: center;
+}
+#portfolio a{
+    margin-inline-end: 50px;
+    color: #333333;
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-decoration: rgb(51, 51, 51);
+    text-align: center;
+}
+#portfolio .all{
+    color: #FF305B;
+}
+#portfolio img{
+    width: 100%;
+    padding: 0;
+}
+.portfolio-item {
+    transition: all 0.4s ease-in-out;
+}
+.portfolio-item .portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 48, 91, 0.85);
+    opacity: 0;
+    transition: all 0.5s ease;
+    transform: translateY(100%);
+}
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+.portfolio-overlay h4 {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+:root {
+    --bg-main: #ffffff;
+    --bg-section: #f8f9fa;
+    --text-main: #333333;
+    --text-muted: #555555;
+    --navbar-bg: #303030;
+}
+[data-theme="dark"] {
+    --bg-main: #121212;
+    --bg-section: #1e1e1e;
+    --text-main: #e0e0e0;
+    --text-muted: #b0b0b0;
+    --navbar-bg: #000000;
+}
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.services, .about {
+    background-color: var(--bg-section) !important;
+}
+
+h2, h3, p {
+    color: var(--text-main);
+}
